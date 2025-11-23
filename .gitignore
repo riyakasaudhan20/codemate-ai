@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.code/
+.venv/
+venv/
+env/
+
+# Env files / secrets
+.env
+.env.* 
+secrets.json
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Byte-compiled / caches
+*.egg-info/
+dist/
+build/
+
+# OS
+Thumbs.db
+Desktop.ini
